@@ -1,0 +1,6 @@
+out/
+*.class
+lib/
+.vscode/
+.idea/
+.env
